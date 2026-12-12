@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coinfetti — Support</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1a1a2e;
+      --muted: #6b7280;
+      --accent: #2ea36b;
+      --accent-light: #e8f6ee;
+      --border: #e5e7eb;
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1512;
+        --card: #17211c;
+        --text: #e8e8e8;
+        --muted: #9aa5a0;
+        --accent: #4ec98d;
+        --accent-light: #16301f;
+        --border: #26332c;
+      }
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 64px;
+    }
+
+    .container { max-width: 680px; margin: 0 auto; }
+
+    header { text-align: center; padding: 40px 0 24px; }
+    header .icon { font-size: 52px; margin-bottom: 12px; }
+    header h1 { font-size: 27px; font-weight: 700; letter-spacing: -0.5px; }
+    header p { color: var(--muted); margin-top: 8px; font-size: 15px; }
+
+    .langnav { text-align: center; margin-bottom: 24px; }
+    .langnav a {
+      display: inline-block;
+      padding: 7px 18px;
+      margin: 0 4px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 14px;
+      color: var(--muted);
+      text-decoration: none;
+      background: var(--card);
+    }
+    .langnav a:hover { border-color: var(--accent); color: var(--accent); }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      font-size: 17px;
+      font-weight: 650;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card h2 .emoji { font-size: 20px; }
+    .card p, .card li { color: var(--muted); font-size: 15px; }
+    .card p + p { margin-top: 10px; }
+
+    .card ul { list-style: none; padding: 0; margin-top: 8px; }
+    .card ul li { padding: 5px 0 5px 20px; position: relative; }
+    .card ul li::before {
+      content: "•";
+      color: var(--accent);
+      position: absolute;
+      left: 4px;
+      font-weight: bold;
+    }
+
+    .card a { color: var(--accent); text-decoration: none; }
+    .card a:hover { text-decoration: underline; }
+
+    details { border-top: 1px solid var(--border); padding: 14px 0; }
+    details:first-of-type { border-top: none; }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      font-size: 20px;
+      color: var(--muted);
+      line-height: 1;
+    }
+    details[open] summary::after { content: "−"; }
+
+    details p { margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.85; }
+
+    .contact-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .contact-btn:hover { opacity: 0.85; text-decoration: none; }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 36px 0 24px;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="icon">📒</div>
+      <h1>Coinfetti Support</h1>
+      <p>A quiet, private ledger for iOS and iPadOS.</p>
+    </header>
+
+    <div class="langnav">
+      <a href="#en">English</a>
+      <a href="#zh">简体中文</a>
+    </div>
+
+    <div id="en"></div>
+
+    <div class="card" style="text-align:center;">
+      <h2 style="justify-content:center;"><span class="emoji">✉️</span> Contact us</h2>
+      <p style="margin-bottom:16px;">Found a bug, hit something confusing, or want a feature?<br>We read every message.</p>
+      <a class="contact-btn" href="mailto:yuwangadev@gmail.com?subject=Coinfetti%20Support">Email yuwangadev@gmail.com</a>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">❓</span> Frequently asked</h2>
+
+      <details>
+        <summary>Where is my data stored? Is it safe?</summary>
+        <p>On your device, in a local database inside the app. If iCloud is on, it also syncs to your own private iCloud database through Apple's CloudKit. The developer has no server and no way to read your records. See the <a href="coinfetti-privacy.html">privacy policy</a> for details.</p>
+      </details>
+
+      <details>
+        <summary>How do I turn on sync?</summary>
+        <p>Sync uses iCloud, so it follows your system settings: sign in to iCloud in iOS Settings, then make sure iCloud Drive is enabled for Coinfetti. There is no separate account to create. If sync looks stalled, open the app and leave it in the foreground for a moment — the first import can take a little while.</p>
+      </details>
+
+      <details>
+        <summary>How do I move to a new iPhone?</summary>
+        <p>Sign in to the same Apple Account and install Coinfetti. With iCloud on, your books download automatically. If you would rather not rely on sync, export a JSON backup on the old device (<em>Me → Backup</em>) and import it on the new one.</p>
+      </details>
+
+      <details>
+        <summary>What is the difference between JSON backup and CSV export?</summary>
+        <p>The JSON backup is a complete snapshot — accounts, categories, entries, budgets, recurring rules and books — and can be imported back to restore everything. The CSV export is plain rows of entries, meant for spreadsheets and for looking at in Numbers or Excel; it cannot be re-imported.</p>
+      </details>
+
+      <details>
+        <summary>How do multiple books work?</summary>
+        <p>Each book is a fully separate world: its own accounts, categories, budgets and entries. Switch books from the pill at the top of the home screen, or manage them in <em>Me → Books</em>. Deleting a book deletes everything inside it, so the app always keeps at least one.</p>
+      </details>
+
+      <details>
+        <summary>Can I record a transfer between two books?</summary>
+        <p>No. Transfers stay inside one book, because a book's net worth is meant to be self-contained. If money really moves between books, record an expense in one and an income in the other.</p>
+      </details>
+
+      <details>
+        <summary>Is there a subscription or in-app purchase?</summary>
+        <p>No. Coinfetti is free, with no ads, no subscription and no locked features.</p>
+      </details>
+
+      <details>
+        <summary>Do I need to create an account?</summary>
+        <p>No. There is no sign-up, no email required, and no password. The app works entirely offline if you prefer.</p>
+      </details>
+
+      <details>
+        <summary>What should I include in a bug report?</summary>
+        <p>Your iOS version, the app version (in <em>Me</em>, at the bottom), what you did right before it happened, and what you expected instead. A screenshot helps a lot. Please don't send a full backup unless we ask — it contains your real financial data.</p>
+      </details>
+    </div>
+
+    <div class="divider">简体中文</div>
+
+    <div id="zh"></div>
+
+    <div class="card" style="text-align:center;">
+      <h2 style="justify-content:center;"><span class="emoji">✉️</span> 联系我们</h2>
+      <p style="margin-bottom:16px;">遇到 bug、有想不通的地方、或者想要某个功能？<br>每封邮件我们都会看。</p>
+      <a class="contact-btn" href="mailto:yuwangadev@gmail.com?subject=%E6%9A%B4%E5%AF%8C%E8%AE%B0%E8%B4%A6%20%E5%8F%8D%E9%A6%88">发邮件到 yuwangadev@gmail.com</a>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">❓</span> 常见问题</h2>
+
+      <details>
+        <summary>我的账存在哪里？安全吗？</summary>
+        <p>存在你的设备上，App 内部的本地数据库。如果开启了 iCloud，会通过 Apple 的 CloudKit 同步到你自己账号下的私有数据库。开发者没有服务器，也读不到你的记录。详见<a href="coinfetti-privacy.html">隐私政策</a>。</p>
+      </details>
+
+      <details>
+        <summary>怎么开启同步？</summary>
+        <p>同步走 iCloud，跟随系统设置：在 iOS「设置」里登录 iCloud，并确认「iCloud 云盘」中暴富记账是开启状态。不需要另外注册账号。如果感觉同步卡住，把 App 打开放在前台等一会儿——首次导入可能要十几秒。</p>
+      </details>
+
+      <details>
+        <summary>换新 iPhone 怎么迁移？</summary>
+        <p>登录同一个 Apple 账户并安装暴富记账，开启 iCloud 后账本会自动下载。如果不信任同步，也可以旧机导出 JSON 备份（「我的 → 备份」），新机再导入。</p>
+      </details>
+
+      <details>
+        <summary>JSON 备份和 CSV 导出有什么区别？</summary>
+        <p>JSON 是完整快照——账户、分类、账目、预算、周期账、账本全都在里面，可以再导入还原。CSV 只是账目明细的表格，给 Numbers / Excel 看数用的，不能导回。</p>
+      </details>
+
+      <details>
+        <summary>多账本怎么用？</summary>
+        <p>每个账本是独立的一套世界：自己的账户、分类、预算和账目。首页顶部胶囊可以切换，「我的 → 账本」里可以新建、改名、删除。删除账本会连同里面的数据一起删掉，所以至少会保留一本。</p>
+      </details>
+
+      <details>
+        <summary>能在两个账本之间转账吗？</summary>
+        <p>不能。转账只在同一本账内，因为一本账的净资产需要自成闭环。如果钱确实从一个账本挪到了另一个，一边记支出、另一边记收入即可。</p>
+      </details>
+
+      <details>
+        <summary>有内购或订阅吗？</summary>
+        <p>没有。暴富记账完全免费，没有广告、没有订阅、也没有把功能锁起来。</p>
+      </details>
+
+      <details>
+        <summary>需要注册账号吗？</summary>
+        <p>不需要。没有注册、不用填邮箱、没有密码。你甚至可以让它完全离线工作。</p>
+      </details>
+
+      <details>
+        <summary>反馈 bug 需要提供什么？</summary>
+        <p>iOS 版本、App 版本（在「我的」页底部）、出问题前你做了什么、以及你期望的结果。附截图会很有帮助。请不要直接发完整备份过来——里面有你的真实财务数据。</p>
+      </details>
+    </div>
+
+    <footer>
+      Coinfetti · 暴富记账 · © 2026
+    </footer>
+
+  </div>
+</body>
+</html>

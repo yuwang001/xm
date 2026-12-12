@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coinfetti — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1a1a2e;
+      --muted: #6b7280;
+      --accent: #2ea36b;
+      --accent-light: #e8f6ee;
+      --border: #e5e7eb;
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1512;
+        --card: #17211c;
+        --text: #e8e8e8;
+        --muted: #9aa5a0;
+        --accent: #4ec98d;
+        --accent-light: #16301f;
+        --border: #26332c;
+      }
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 64px;
+    }
+
+    .container { max-width: 680px; margin: 0 auto; }
+
+    header { text-align: center; padding: 40px 0 24px; }
+    header .icon { font-size: 52px; margin-bottom: 12px; }
+    header h1 { font-size: 27px; font-weight: 700; letter-spacing: -0.5px; }
+    header p { color: var(--muted); margin-top: 8px; font-size: 15px; }
+
+    .langnav { text-align: center; margin-bottom: 24px; }
+    .langnav a {
+      display: inline-block;
+      padding: 7px 18px;
+      margin: 0 4px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 14px;
+      color: var(--muted);
+      text-decoration: none;
+      background: var(--card);
+    }
+    .langnav a:hover { border-color: var(--accent); color: var(--accent); }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      font-size: 17px;
+      font-weight: 650;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card h2 .emoji { font-size: 20px; }
+
+    .card p, .card li { color: var(--muted); font-size: 15px; }
+    .card p + p { margin-top: 10px; }
+
+    .card ul { list-style: none; padding: 0; margin-top: 8px; }
+    .card ul li { padding: 5px 0 5px 20px; position: relative; }
+    .card ul li::before {
+      content: "•";
+      color: var(--accent);
+      position: absolute;
+      left: 4px;
+      font-weight: bold;
+    }
+
+    .card a { color: var(--accent); text-decoration: none; }
+    .card a:hover { text-decoration: underline; }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 36px 0 24px;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="icon">🔒</div>
+      <h1>Coinfetti — Privacy Policy</h1>
+      <p>Effective 12 December 2026 · Last updated 12 December 2026</p>
+    </header>
+
+    <div class="langnav">
+      <a href="#en">English</a>
+      <a href="#zh">简体中文</a>
+    </div>
+
+    <div id="en"></div>
+
+    <div class="card">
+      <h2><span class="emoji">✅</span> The short version</h2>
+      <p>Coinfetti keeps your ledger on your device and, if you turn on iCloud, in your own private iCloud database. We do not run a server. We have no user accounts, no analytics, no advertising, and no third-party SDKs. We cannot see your records.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">📥</span> What we collect</h2>
+      <p><strong>Nothing.</strong> The app does not create an account, does not ask for your name, phone number, or email, and does not transmit your entries to us.</p>
+      <ul>
+        <li>No usage analytics or telemetry</li>
+        <li>No advertising identifiers</li>
+        <li>No crash-reporting SDK</li>
+        <li>No third-party libraries that collect data</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">📱</span> Where your data lives</h2>
+      <p><strong>On your device.</strong> Your accounts, entries, categories, budgets and recurring rules are stored in a local database inside the app.</p>
+      <p><strong>In your iCloud, if you use it.</strong> When iCloud is available, the app syncs through Apple's CloudKit into your <em>private</em> database — the part of iCloud that only you can read. The developer has no access to it and cannot read, export or restore your records. Apple handles that storage under the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+      <p>If you are signed out of iCloud, or iCloud Drive is disabled for Coinfetti, the app works entirely offline and stores nothing outside your device.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">💾</span> Backup and export</h2>
+      <p>You can export a full JSON backup or a CSV file at any time from <em>Me → Backup</em>. Those files are created on your device and handed to the share sheet — wherever you send them is up to you. We never receive a copy.</p>
+      <p>Imported backups are read locally on your device.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">🚫</span> What we never do</h2>
+      <ul>
+        <li>We do not sell or share your data — we never have it</li>
+        <li>We do not show ads or use ad networks</li>
+        <li>We do not track you across apps or websites</li>
+        <li>We do not require an email address to use the app</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">🔑</span> Permissions</h2>
+      <p>Coinfetti does not request access to your camera, photos, contacts, location, microphone, or health data. The only system capability it uses is iCloud, and only if you have it enabled.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">👶</span> Children</h2>
+      <p>The app is rated 4+ and does not knowingly collect personal information from anyone, including children under 13.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">🗑️</span> Deleting your data</h2>
+      <ul>
+        <li><strong>On this device:</strong> delete the app. Its local database goes with it.</li>
+        <li><strong>In iCloud:</strong> delete the entries inside the app and let sync finish, or manage the app's iCloud data from <em>Settings → Apple Account → iCloud → Manage Account Storage</em>.</li>
+      </ul>
+      <p>Because we hold no copy, there is nothing for us to delete on our side.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">📝</span> Changes to this policy</h2>
+      <p>If this policy changes, the updated version will be posted on this page with a new effective date. Material changes will also be noted in the app's release notes.</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">✉️</span> Contact</h2>
+      <p>Questions about privacy? Email <a href="mailto:yuwangadev@gmail.com">yuwangadev@gmail.com</a>.</p>
+    </div>
+
+    <div class="divider">简体中文</div>
+
+    <div id="zh"></div>
+
+    <div class="card">
+      <h2><span class="emoji">✅</span> 一句话概括</h2>
+      <p>暴富记账把你的账本存在本机；如果你开启 iCloud，就存在你自己 iCloud 的私有数据库中。我们没有服务器，没有账号体系，没有统计、没有广告、没有第三方 SDK。我们看不到你的任何记录。</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">📥</span> 我们收集什么</h2>
+      <p><strong>什么都不收集。</strong>App 不需要注册，不问你的姓名、手机号或邮箱，也不会把你的账目传给我们。</p>
+      <ul>
+        <li>没有使用统计或埋点</li>
+        <li>没有广告标识符</li>
+        <li>没有崩溃收集 SDK</li>
+        <li>没有会收集数据的第三方库</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">📱</span> 数据存在哪里</h2>
+      <p><strong>存在你的设备上。</strong>账户、账目、分类、预算和周期账都存在 App 内部的本地数据库中。</p>
+      <p><strong>如果你用 iCloud，也存在你的 iCloud 里。</strong>当 iCloud 可用时，App 通过 Apple 的 CloudKit 同步到你账号下的<em>私有</em>数据库——只有你能读取的那一部分。开发者无权访问，无法读取、导出或恢复你的记录。这部分存储受 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>约束。</p>
+      <p>如果你退出 iCloud、或为暴富记账关闭了 iCloud Drive，App 会完全离线工作，本机之外不留任何副本。</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">💾</span> 备份与导出</h2>
+      <p>你可以随时在「我的 → 备份」导出完整的 JSON 备份或 CSV 文件。这些文件在你的设备上生成，通过系统分享面板交给你的目标位置，我们不会收到副本。</p>
+      <p>导入备份时，文件也只在本机解析。</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">🚫</span> 我们不会做的事</h2>
+      <ul>
+        <li>不出售、不共享你的数据——我们根本拿不到</li>
+        <li>不展示广告，不接入广告平台</li>
+        <li>不跨 App 或网站追踪你</li>
+        <li>不要求你提供邮箱才能使用</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">🔑</span> 系统权限</h2>
+      <p>暴富记账不申请相机、相册、通讯录、定位、麦克风或健康数据权限。它唯一使用的系统能力是 iCloud，且仅在你开启时使用。</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">👶</span> 儿童隐私</h2>
+      <p>本 App 分级为 4+，不主动收集任何人的个人信息，包括 13 岁以下儿童。</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">🗑️</span> 如何删除你的数据</h2>
+      <ul>
+        <li><strong>本机：</strong>删除 App，本地数据库随之清除。</li>
+        <li><strong>iCloud：</strong>在 App 内删除账目并等待同步完成；或在「设置 → Apple 账户 → iCloud → 管理账户存储」中管理该 App 的 iCloud 数据。</li>
+      </ul>
+      <p>因为我们不持有任何副本，所以服务端没有需要删除的数据。</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">📝</span> 政策变更</h2>
+      <p>本政策如有更新，会在本页发布新版本并更新生效日期；重要变更也会写进 App 的版本更新说明。</p>
+    </div>
+
+    <div class="card">
+      <h2><span class="emoji">✉️</span> 联系我们</h2>
+      <p>关于隐私的问题，请发邮件至 <a href="mailto:yuwangadev@gmail.com">yuwangadev@gmail.com</a>。</p>
+    </div>
+
+    <footer>
+      Coinfetti · 暴富记账 · © 2026
+    </footer>
+
+  </div>
+</body>
+</html>
