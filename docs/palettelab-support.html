@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palette Lab — Support</title>
+<style>
+  :root {
+    --bg: #fdfaf7;
+    --card: #ffffff;
+    --text: #241d18;
+    --muted: #7a6a5f;
+    --accent: #d8642f;
+    --accent-soft: #fdf0e7;
+    --border: #f0e4da;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #100e0d;
+      --card: #1a1715;
+      --text: #f0e9e3;
+      --muted: #a3948a;
+      --accent: #f0895a;
+      --accent-soft: #2a1a12;
+      --border: #2b2521;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.72;
+    padding: 24px 16px 64px;
+  }
+  .container { max-width: 680px; margin: 0 auto; }
+  header { text-align: center; padding: 36px 0 20px; }
+  header .icon { font-size: 48px; margin-bottom: 10px; }
+  header h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.4px; }
+  header p { color: var(--muted); margin-top: 8px; font-size: 14px; }
+  .langnav { text-align: center; margin-bottom: 24px; }
+  .langnav a {
+    display: inline-block; padding: 7px 18px; margin: 0 4px;
+    border: 1px solid var(--border); border-radius: 999px;
+    font-size: 14px; color: var(--muted); text-decoration: none; background: var(--card);
+  }
+  .langnav a:hover { border-color: var(--accent); color: var(--accent); }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 22px 24px; margin-bottom: 16px;
+  }
+  .card h2 { font-size: 17px; font-weight: 650; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .card h2 .emoji { font-size: 19px; }
+  .card h3 { font-size: 14.5px; font-weight: 650; margin: 16px 0 5px; }
+  .card h3:first-of-type { margin-top: 4px; }
+  .card p { margin-bottom: 10px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul, .card ol { margin: 6px 0 10px 20px; }
+  .card li { margin-bottom: 5px; }
+  .card li:last-child { margin-bottom: 0; }
+  a { color: var(--accent); }
+  strong { font-weight: 650; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.88em; background: var(--accent-soft);
+    padding: 2px 5px; border-radius: 5px;
+  }
+  .hl { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 12px 14px; border-radius: 8px; }
+  .mailbtn {
+    display: inline-block; padding: 11px 22px; border-radius: 10px;
+    background: var(--accent); color: #fff; font-weight: 600; text-decoration: none;
+  }
+  .mailbtn:hover { opacity: .9; }
+  .divider { display: flex; align-items: center; gap: 12px; margin: 34px 0 22px; color: var(--muted); font-size: 13px; }
+  .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+  footer a { color: var(--muted); }
+  @media (max-width: 420px) {
+    header h1 { font-size: 22px; }
+    .card { padding: 18px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="icon">🎨</div>
+    <h1>Palette Lab — Support</h1>
+    <p>Extract a palette from a photo, then find out whether it actually works.</p>
+  </header>
+
+  <div class="langnav">
+    <a href="#en">English</a>
+    <a href="#zh">简体中文</a>
+  </div>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <div id="en"></div>
+
+  <div class="card">
+    <h2><span class="emoji">✉️</span> Contact us</h2>
+    <p>Found a bug, or something looks wrong? Email us — a human reads every message.</p>
+    <p><a class="mailbtn" href="mailto:yuwangadev@gmail.com?subject=Palette%20Lab%20support">yuwangadev@gmail.com</a></p>
+    <p style="margin-top:14px; color:var(--muted); font-size:14px;">We usually reply within 2–3 days. Palette Lab is made by a very small team.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🚀</span> Getting started</h2>
+    <ol>
+      <li><strong>Import a photo.</strong> On the Capture tab, tap <em>Choose from Photos</em> (or <em>Take a photo</em>). Screenshots work well too.</li>
+      <li><strong>Adjust the count.</strong> Pick 4, 5 or 6 colours. The app groups similar pixels so you do not end up with five shades of the same grey.</li>
+      <li><strong>Check it.</strong> The Analyze tab shows how much of the image each colour covers, every pairwise contrast ratio, a harmony score, and what the palette looks like to colour-blind viewers.</li>
+      <li><strong>See it in context.</strong> The Preview tab renders your colours into seven real interfaces — dashboard, chart, list, detail, login, settings, gallery.</li>
+      <li><strong>Take it with you.</strong> Export <code>.ase</code>, JSON or CSS variables from the export sheet in the top-right of the Capture tab.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📐</span> Reading the numbers</h2>
+
+    <h3>Contrast matrix</h3>
+    <p>Each cell is the WCAG 2.2 contrast ratio between two colours in your palette. <strong>AAA</strong> means 7:1 or better, <strong>AA</strong> means 4.5:1 (the usual minimum for body text), <strong>Large text</strong> means 3:1, which only passes for large or bold type. Red cells fail.</p>
+
+    <h3>Harmony score</h3>
+    <p>The score compares your palette's hue angles against four classic schemes — analogous, complementary, triadic, split complementary — and reports the closest one. A low score is not an error; plenty of good designs are deliberately off-template.</p>
+
+    <h3>Colour vision</h3>
+    <p>Simulates protanopia, deuteranopia and tritanopia, then reports the smallest colour difference in the simulated palette. If two colours collapse to a ΔE below 6, the app tells you which pair, and suggests changing lightness rather than hue.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📦</span> Exporting</h2>
+
+    <h3>Adobe swatch (.ase)</h3>
+    <p>Open it in Photoshop or Illustrator via <em>Swatches → Load Swatches</em>. For Figma, use an ASE import plugin. If a particular tool refuses the file, the JSON export contains the same colours.</p>
+
+    <h3>JSON / CSS variables</h3>
+    <p>JSON carries hex, weight and OKLCH for each colour. The CSS export is a ready-to-paste <code>:root</code> block with your colours plus a background/foreground pair chosen by contrast.</p>
+
+    <h3>Share card</h3>
+    <p>Renders a tall image with the swatches, hex values and minimum colour difference — handy for sending a palette to someone in a chat.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">❓</span> Frequently asked</h2>
+
+    <h3>Why do I get different colours than a colour picker?</h3>
+    <p>A picker samples one pixel. Palette Lab clusters the whole image in OKLab (a perceptually uniform space) and reports each cluster's share of the image, so a large pale wall does not swallow the one colour you actually care about.</p>
+
+    <h3>Can I keep a colour while changing the count?</h3>
+    <p>Yes — tap the lock icon next to a swatch. Locked colours survive re-extraction and keep their original share.</p>
+
+    <h3>Where are my saved palettes? Can I move them to another device?</h3>
+    <p>They are stored inside the app on this device only. There is no account and no cloud sync, so they cannot be transferred, and deleting the app deletes them.</p>
+
+    <h3>I don't see "Take a photo"</h3>
+    <p>The camera button only appears when a camera is available. If it is there but nothing happens, check <em>Settings → Palette Lab → Camera</em> and allow access.</p>
+
+    <h3>How do I switch between English and Chinese?</h3>
+    <p>Open the <strong>Mine</strong> tab → <strong>Preferences</strong> → <strong>Language</strong>, then choose Follow system, English or 中文. The change applies immediately.</p>
+
+    <h3>Does it work offline?</h3>
+    <p>Completely. The app never connects to the internet.</p>
+
+    <h3>Which devices are supported?</h3>
+    <p>iPhone and iPad running iOS 18 or later.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🐞</span> Reporting a bug</h2>
+    <p>To help us reproduce it quickly, please include:</p>
+    <ul>
+      <li>Device model and iOS version (Settings → General → About)</li>
+      <li>The app version shown in Mine → About</li>
+      <li>What you did, what you expected, and what happened</li>
+      <li>The photo you used, if the problem is about colour extraction</li>
+      <li>A screenshot if the problem is visual</li>
+    </ul>
+  </div>
+
+  <!-- ===================== 中文 ===================== -->
+  <div class="divider">简体中文</div>
+  <div id="zh"></div>
+
+  <div class="card">
+    <h2><span class="emoji">✉️</span> 联系我们</h2>
+    <p>遇到问题，或觉得哪里不对，欢迎发邮件——每一封都会有人看。</p>
+    <p><a class="mailbtn" href="mailto:yuwangadev@gmail.com?subject=Palette%20Lab%20%E5%8F%8D%E9%A6%88">yuwangadev@gmail.com</a></p>
+    <p style="margin-top:14px; color:var(--muted); font-size:14px;">通常两三天内回复。这是个很小的团队，谢谢你的耐心。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🚀</span> 快速上手</h2>
+    <ol>
+      <li><strong>导入照片。</strong>在「取色」页点「从相册选择」（或「拍照」）。截图同样可用。</li>
+      <li><strong>调整色数。</strong>可选 4、5、6 色。相近的像素会被合并，不会出现五个几乎一样的灰。</li>
+      <li><strong>看分析。</strong>「分析」页给出每个颜色的面积占比、两两对比度、和谐度评分，以及色盲用户看到的样子。</li>
+      <li><strong>看实景。</strong>「预览」页把配色套进七种真实界面：仪表盘、图表、列表、详情、登录页、设置、画廊。</li>
+      <li><strong>带走。</strong>在取色页右上角打开导出，可选择 <code>.ase</code>、JSON 或 CSS 变量。</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📐</span> 数字怎么看</h2>
+
+    <h3>对比度矩阵</h3>
+    <p>每一格是调色板中两个颜色之间的 WCAG 2.2 对比度。<strong>AAA</strong> 表示 7:1 以上，<strong>AA</strong> 表示 4.5:1（正文的常规门槛），<strong>大字</strong> 表示 3:1，只够大号或粗体字使用。红色格子表示不达标。</p>
+
+    <h3>和谐度</h3>
+    <p>把配色里的色相角与四种经典关系比对——类似色、互补色、三分色、分裂互补——给出最接近的一种及评分。分数低不代表有问题，很多好设计本来就不按套路来。</p>
+
+    <h3>色觉模拟</h3>
+    <p>模拟红色盲、绿色盲、蓝黄色盲，然后给出模拟后调色板里的最小色差。若两个颜色的 ΔE 低于 6，App 会指出是哪一对，并建议改明度而不是只改色相。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📦</span> 导出怎么用</h2>
+
+    <h3>Adobe 色板（.ase）</h3>
+    <p>在 Photoshop / Illustrator 里通过「色板 → 载入色板」打开；Figma 需装 ASE 导入插件。若某个工具不认这个文件，JSON 里含有同样的色值。</p>
+
+    <h3>JSON / CSS 变量</h3>
+    <p>JSON 包含每个颜色的 hex、占比和 OKLCH。CSS 是一段可直接粘走的 <code>:root</code> 块，并按对比度挑好了背景色与前景色。</p>
+
+    <h3>分享长图</h3>
+    <p>生成一张竖版图片，包含色块、色值与最小色差，方便直接发给别人。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">❓</span> 常见问题</h2>
+
+    <h3>为什么和取色器取到的颜色不一样？</h3>
+    <p>取色器只取一个像素。Palette Lab 会在 OKLab 空间对整张图做聚类，并报告每类的面积占比，这样一大片浅色墙面不会把你真正想要的那个色挤掉。</p>
+
+    <h3>改色数时能保住某个颜色吗？</h3>
+    <p>可以，点色块右侧的锁图标。锁定色在重新提取时会保留，并沿用原来的占比。</p>
+
+    <h3>方案存在哪里？能换设备吗？</h3>
+    <p>只存在本机 App 内。没有账号、没有云同步，因此无法迁移；卸载 App 即删除。</p>
+
+    <h3>没看到「拍照」按钮</h3>
+    <p>只有设备具备相机时才会显示。若按钮存在但没反应，请到「设置 → Palette Lab → 相机」里允许访问。</p>
+
+    <h3>怎么切换中英文？</h3>
+    <p>「我的」→「偏好」→「语言」，可选跟随系统、English 或中文，切换后立即生效。</p>
+
+    <h3>能离线用吗？</h3>
+    <p>完全可以。App 不会连接网络。</p>
+
+    <h3>支持哪些设备？</h3>
+    <p>iOS 18 及以上的 iPhone 与 iPad。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🐞</span> 反馈问题</h2>
+    <p>为了能快速复现，麻烦附上：</p>
+    <ul>
+      <li>设备型号与 iOS 版本（设置 → 通用 → 关于本机）</li>
+      <li>App 版本号（我的 → 关于）</li>
+      <li>你做了什么、期望什么、实际发生了什么</li>
+      <li>如果是取色相关问题，请附上那张照片</li>
+      <li>如果是界面问题，附一张截图</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>Palette Lab · <a href="palettelab-privacy.html">Privacy Policy</a> · <a href="mailto:yuwangadev@gmail.com">yuwangadev@gmail.com</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
